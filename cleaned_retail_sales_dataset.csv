@@ -1,0 +1,501 @@
+Order_ID,Order_Date,Customer_Name,City,Region,Category,Product,Quantity,Unit_Price,Discount_Percent,Total_Sales,Cost,Profit,Payment_Method,Salesperson
+1001,2025-04-25,Sai,Lucknow,North,Electronics,Laptop,3,55000,5,156750.0,126000,30750.0,UPI,Rohit
+1002,2025-04-22,Karthik,Mysuru,South,Grocery,Rice Bag,1,1800,0,1800.0,1500,300.0,Net Banking,Nisha
+1003,2025-10-29,Ananya,Bengaluru,South,Furniture,Bookshelf,2,6500,15,11050.0,9600,1500.0,UPI,Rahul
+1004,2025-04-21,Sneha,Chandigarh,North,Grocery,Tea Powder,3,650,5,1852.5,1440,412.5,UPI,Sneha
+1005,2025-05-16,Aarav,Pune,West,Electronics,Smart TV,3,45000,20,108000.0,108000,0.0,Cash,Rohit
+1006,2025-11-18,Eshwar,Mysuru,South,Grocery,Rice Bag,5,1800,10,8100.0,7500,600.0,Debit Card,Nisha
+1007,2025-02-10,Karthik,Hubballi,South,Electronics,Laptop,2,55000,10,99000.0,84000,15000.0,UPI,Vikram
+1008,2025-07-01,Rahul,Belagavi,South,Grocery,Tea Powder,2,650,10,1170.0,960,210.0,Debit Card,Sneha
+1009,2025-07-14,Ananya,Delhi,North,Furniture,Study Table,2,9000,15,15300.0,14000,1300.0,Net Banking,Priya
+1010,2025-06-11,Pooja,Lucknow,North,Clothing,Shirt,2,1200,0,2400.0,1400,1000.0,Debit Card,Sneha
+1011,2025-11-26,Neha,Hubballi,South,Clothing,Jeans,4,2200,15,7480.0,5600,1880.0,Credit Card,Kiran
+1012,2025-10-26,Pooja,Mangaluru,South,Furniture,Sofa,5,32000,15,136000.0,130000,6000.0,Debit Card,Priya
+1013,2025-03-20,Shraddha,Mangaluru,South,Grocery,Rice Bag,1,1800,0,1800.0,1500,300.0,Credit Card,Vikram
+1014,2025-08-28,Harsha,Delhi,North,Electronics,Headphones,4,2500,20,8000.0,6800,1200.0,Debit Card,Rohit
+1015,2025-11-25,Sneha,Bhubaneswar,East,Electronics,Laptop,5,55000,10,247500.0,210000,37500.0,UPI,Kiran
+1016,2025-09-14,Rohan,Pune,West,Furniture,Bookshelf,1,6500,10,5850.0,4800,1050.0,Net Banking,Sneha
+1017,2025-03-24,Samarth,Bhubaneswar,East,Clothing,Jeans,2,2200,10,3960.0,2800,1160.0,Net Banking,Amit
+1018,2025-07-05,Priya,Delhi,North,Clothing,Shoes,1,4000,0,4000.0,2800,1200.0,Credit Card,Amit
+1019,2025-09-30,Sai,Hubballi,South,Electronics,Laptop,4,55000,0,220000.0,168000,52000.0,Credit Card,Megha
+1020,2025-08-05,Rahul,Jaipur,North,Furniture,Sofa,5,32000,20,128000.0,130000,-2000.0,Net Banking,Priya
+1021,2025-09-22,Neha,Chandigarh,North,Clothing,Shoes,3,4000,15,10200.0,8400,1800.0,UPI,Priya
+1022,2025-10-11,Karthik,Hubballi,South,Electronics,Smart TV,1,45000,20,36000.0,36000,0.0,Net Banking,Priya
+1023,2025-01-17,Sneha,Bengaluru,South,Electronics,Laptop,2,55000,0,110000.0,84000,26000.0,UPI,Rohit
+1024,2025-03-09,Akash,Hubballi,South,Clothing,Shoes,2,4000,20,6400.0,5600,800.0,Net Banking,Megha
+1025,2025-02-19,Prajwal,Hubballi,South,Grocery,Sugar,2,700,0,1400.0,1120,280.0,Cash,Ananya
+1026,2025-02-01,Pooja,Pune,West,Grocery,Sugar,1,700,0,700.0,560,140.0,Debit Card,Sneha
+1027,2025-03-13,Aisha,Hubballi,South,Furniture,Study Table,5,9000,15,38250.0,35000,3250.0,Credit Card,Kiran
+1028,2025-02-20,Aarav,Ahmedabad,West,Furniture,Office Chair,4,7000,20,22400.0,20800,1600.0,Net Banking,Amit
+1029,2025-09-04,Rahul,Mysuru,South,Furniture,Study Table,4,9000,15,30600.0,28000,2600.0,Cash,Amit
+1030,2025-08-21,Priya,Mangaluru,South,Grocery,Rice Bag,4,1800,10,6480.0,6000,480.0,Cash,Rohit
+1031,2025-04-22,Aarav,Lucknow,North,Grocery,Cooking Oil,2,1500,10,2700.0,2400,300.0,Net Banking,Rohit
+1032,2025-09-02,Harsha,Bengaluru,South,Clothing,Shirt,1,1200,20,960.0,700,260.0,Net Banking,Rahul
+1033,2025-02-04,Prajwal,Bengaluru,South,Electronics,Mobile,1,22000,20,17600.0,17000,600.0,Credit Card,Vikram
+1034,2025-08-03,Prajwal,Mysuru,South,Furniture,Office Chair,5,7000,0,35000.0,26000,9000.0,Net Banking,Nisha
+1035,2025-05-03,Ananya,Jaipur,North,Clothing,Jacket,2,3500,10,6300.0,4800,1500.0,Cash,Rahul
+1036,2025-01-05,Neha,Lucknow,North,Clothing,Shoes,3,4000,0,12000.0,8400,3600.0,Net Banking,Nisha
+1037,2025-05-16,Sai,Mysuru,South,Electronics,Smart Watch,2,6000,20,9600.0,8600,1000.0,Debit Card,Sneha
+1038,2025-08-13,Samarth,Patna,East,Furniture,Sofa,3,32000,5,91200.0,78000,13200.0,Debit Card,Nisha
+1039,2025-03-10,Ananya,Kolkata,East,Electronics,Smart Watch,3,6000,0,18000.0,12900,5100.0,UPI,Sneha
+1040,2025-04-18,Sneha,Chandigarh,North,Furniture,Sofa,3,32000,20,76800.0,78000,-1200.0,Credit Card,Kiran
+1041,2025-11-21,Aisha,Jaipur,North,Grocery,Tea Powder,1,650,0,650.0,480,170.0,Debit Card,Amit
+1042,2025-08-15,Samarth,Bengaluru,South,Clothing,Jeans,3,2200,5,6270.0,4200,2070.0,Cash,Rohit
+1043,2025-01-19,Megha,Bengaluru,South,Electronics,Laptop,2,55000,20,88000.0,84000,4000.0,Net Banking,Rohit
+1044,2025-07-06,Aarav,Mangaluru,South,Grocery,Cooking Oil,1,1500,10,1350.0,1200,150.0,Debit Card,Priya
+1045,2025-07-28,Eshwar,Lucknow,North,Furniture,Office Chair,3,7000,20,16800.0,15600,1200.0,Credit Card,Priya
+1046,2025-04-02,Sneha,Bhubaneswar,East,Furniture,Study Table,4,9000,0,36000.0,28000,8000.0,Cash,Priya
+1047,2025-08-29,Karthik,Belagavi,South,Furniture,Office Chair,4,7000,0,28000.0,20800,7200.0,Credit Card,Megha
+1048,2025-12-04,Rahul,Mumbai,West,Clothing,Jeans,2,2200,0,4400.0,2800,1600.0,Cash,Ananya
+1049,2025-07-24,Prajwal,Belagavi,South,Electronics,Smart TV,3,45000,20,108000.0,108000,0.0,Net Banking,Ananya
+1050,2025-05-16,Aarav,Bengaluru,South,Electronics,Smart TV,2,45000,20,72000.0,72000,0.0,UPI,Nisha
+1051,2025-09-19,Aditya,Pune,West,Clothing,Jacket,4,3500,20,11200.0,9600,1600.0,Cash,Nisha
+1052,2025-09-24,Samarth,Hubballi,South,Clothing,Shirt,4,1200,0,4800.0,2800,2000.0,Credit Card,Ananya
+1053,2025-12-06,Aditya,Pune,West,Electronics,Smart TV,5,45000,10,202500.0,180000,22500.0,Debit Card,Rohit
+1054,2025-10-11,Sai,Belagavi,South,Grocery,Tea Powder,4,650,10,2340.0,1920,420.0,Credit Card,Vikram
+1055,2025-06-04,Pooja,Lucknow,North,Grocery,Cooking Oil,5,1500,20,6000.0,6000,0.0,Net Banking,Amit
+1056,2025-11-07,Shraddha,Belagavi,South,Clothing,Jeans,4,2200,20,7040.0,5600,1440.0,Debit Card,Megha
+1057,2025-03-28,Prajwal,Ahmedabad,West,Grocery,Cooking Oil,5,1500,15,6375.0,6000,375.0,UPI,Kiran
+1058,2025-04-26,Rahul,Jaipur,North,Clothing,Shirt,2,1200,10,2160.0,1400,760.0,Credit Card,Amit
+1059,2025-08-22,Aisha,Bengaluru,South,Furniture,Bookshelf,5,6500,0,32500.0,24000,8500.0,Net Banking,Priya
+1060,2025-03-17,Shraddha,Chandigarh,North,Grocery,Sugar,4,700,5,2660.0,2240,420.0,UPI,Sneha
+1061,2025-08-26,Aarav,Kolkata,East,Grocery,Cooking Oil,2,1500,20,2400.0,2400,0.0,Net Banking,Priya
+1062,2025-12-08,Harsha,Patna,East,Electronics,Headphones,2,2500,15,4250.0,3400,850.0,Net Banking,Nisha
+1063,2025-03-23,Kavya,Mumbai,West,Grocery,Sugar,5,700,15,2975.0,2800,175.0,Cash,Kiran
+1064,2025-11-17,Karthik,Kolkata,East,Furniture,Sofa,5,32000,15,136000.0,130000,6000.0,Unknown,Megha
+1065,2025-06-13,Samarth,Mysuru,South,Clothing,Jeans,3,2200,10,5940.0,4200,1740.0,UPI,Rahul
+1066,2025-02-02,Aisha,Mangaluru,South,Furniture,Bookshelf,2,6500,5,12350.0,9600,2750.0,Cash,Ananya
+1067,2025-08-04,Pooja,Jaipur,North,Grocery,Sugar,1,700,5,665.0,560,105.0,Net Banking,Amit
+1068,2025-06-02,Pooja,Bhubaneswar,East,Grocery,Sugar,1,700,10,630.0,560,70.0,Cash,Rohit
+1069,2025-08-12,Kavya,Chandigarh,North,Furniture,Bookshelf,2,6500,10,11700.0,9600,1500.0,UPI,Vikram
+1070,2025-11-15,Samarth,Mumbai,West,Grocery,Cooking Oil,4,1500,5,5700.0,4800,900.0,UPI,Vikram
+1071,2025-08-25,Rohan,Delhi,North,Electronics,Laptop,4,55000,5,209000.0,168000,41000.0,UPI,Kiran
+1072,2025-06-22,Pooja,Pune,West,Clothing,Jeans,4,2200,10,7920.0,5600,2320.0,Debit Card,Vikram
+1073,2025-01-27,Megha,Belagavi,South,Electronics,Headphones,1,2500,20,2000.0,1700,300.0,Credit Card,Sneha
+1074,2025-01-11,Eshwar,Kolkata,East,Electronics,Laptop,2,55000,5,104500.0,84000,20500.0,Credit Card,Priya
+1075,2025-08-27,Ananya,Mangaluru,South,Grocery,Rice Bag,5,1800,5,8550.0,7500,1050.0,Debit Card,Rahul
+1076,2025-10-24,Arjun,Delhi,North,Electronics,Mobile,3,22000,0,66000.0,51000,15000.0,Debit Card,Nisha
+1077,2025-10-31,Shraddha,Lucknow,North,Grocery,Sugar,2,700,0,1400.0,1120,280.0,Credit Card,Sneha
+1078,2025-06-27,Samarth,Chandigarh,North,Clothing,Shirt,5,1200,0,6000.0,3500,2500.0,Cash,Ananya
+1079,2025-02-24,Aisha,Mysuru,South,Clothing,Shirt,4,1200,15,4080.0,2800,1280.0,Debit Card,Megha
+1080,2025-11-30,Ananya,Chandigarh,North,Furniture,Bookshelf,2,6500,20,10400.0,9600,800.0,Net Banking,Rohit
+1081,2025-05-18,Sneha,Kolkata,East,Grocery,Sugar,4,700,20,2240.0,2240,0.0,Credit Card,Sneha
+1082,2025-11-09,Prajwal,Belagavi,South,Grocery,Cooking Oil,4,1500,20,4800.0,4800,0.0,Cash,Ananya
+1083,2025-04-19,Megha,Bengaluru,South,Grocery,Tea Powder,2,650,15,1105.0,960,145.0,Debit Card,Ananya
+1084,2025-02-13,Karthik,Belagavi,South,Clothing,Shirt,5,1200,5,5700.0,3500,2200.0,Cash,Megha
+1085,2025-01-09,Vivaan,Jaipur,North,Furniture,Bookshelf,4,6500,15,22100.0,19200,2900.0,Debit Card,Priya
+1086,2025-08-31,Samarth,Pune,West,Furniture,Sofa,5,32000,10,144000.0,130000,14000.0,Net Banking,Ananya
+1087,2025-06-06,Ananya,Pune,West,Clothing,Jacket,4,3500,10,12600.0,9600,3000.0,Credit Card,Sneha
+1088,2025-12-20,Rohan,Chandigarh,North,Furniture,Sofa,1,32000,20,25600.0,26000,-400.0,Credit Card,Priya
+1089,2025-11-02,Priya,Chandigarh,North,Grocery,Tea Powder,5,650,20,2600.0,2400,200.0,UPI,Priya
+1090,2025-01-08,Samarth,Belagavi,South,Furniture,Sofa,2,32000,10,57600.0,52000,5600.0,Credit Card,Kiran
+1091,2025-11-23,Kavya,Bengaluru,South,Electronics,Smart Watch,3,6000,5,17100.0,12900,4200.0,UPI,Amit
+1092,2025-06-24,Rohan,Delhi,North,Clothing,Shoes,4,4000,15,13600.0,11200,2400.0,UPI,Kiran
+1093,2025-09-09,Vivaan,Bhubaneswar,East,Grocery,Rice Bag,1,1800,15,1530.0,1500,30.0,Net Banking,Amit
+1094,2025-03-02,Samarth,Mangaluru,South,Furniture,Sofa,1,32000,5,30400.0,26000,4400.0,Cash,Nisha
+1095,2025-06-02,Akash,Delhi,North,Furniture,Bookshelf,4,6500,15,22100.0,19200,2900.0,Cash,Kiran
+1096,2025-11-17,Rahul,Delhi,North,Electronics,Smart Watch,1,6000,5,5700.0,4300,1400.0,Debit Card,Sneha
+1097,2025-03-22,Arjun,Mangaluru,South,Furniture,Study Table,5,9000,0,45000.0,35000,10000.0,Cash,Megha
+1098,2025-05-28,Priya,Chandigarh,North,Grocery,Tea Powder,1,650,5,617.5,480,137.5,Cash,Sneha
+1099,2025-08-06,Aditya,Lucknow,North,Furniture,Sofa,5,32000,5,152000.0,130000,22000.0,Net Banking,Priya
+1100,2025-01-31,Rohan,Lucknow,North,Furniture,Sofa,2,32000,0,64000.0,52000,12000.0,Debit Card,Nisha
+1101,2025-12-19,Priya,Chandigarh,North,Clothing,Shoes,1,4000,15,3400.0,2800,600.0,Cash,Kiran
+1102,2025-01-21,Aisha,Jaipur,North,Grocery,Sugar,1,700,20,560.0,560,0.0,Debit Card,Nisha
+1103,2025-10-28,Arjun,Belagavi,South,Electronics,Laptop,2,55000,20,88000.0,84000,4000.0,Debit Card,Nisha
+1104,2025-05-23,Rohan,Bengaluru,South,Furniture,Bookshelf,5,6500,15,27625.0,24000,3625.0,Net Banking,Vikram
+1105,2025-07-29,Sneha,Lucknow,North,Grocery,Rice Bag,4,1800,10,6480.0,6000,480.0,Debit Card,Sneha
+1106,2025-05-28,Prajwal,Bhubaneswar,East,Furniture,Sofa,4,32000,15,108800.0,104000,4800.0,Cash,Rohit
+1107,2025-06-15,Aditya,Bengaluru,South,Grocery,Rice Bag,3,1800,10,4860.0,4500,360.0,Cash,Rohit
+1108,2025-01-28,Rahul,Bhubaneswar,East,Electronics,Smart Watch,4,6000,15,20400.0,17200,3200.0,Net Banking,Ananya
+1109,2025-05-17,Samarth,Delhi,North,Grocery,Sugar,1,700,5,665.0,560,105.0,Credit Card,Kiran
+1110,2025-05-03,Rohan,Ahmedabad,West,Grocery,Rice Bag,1,1800,20,1440.0,1500,-60.0,Debit Card,Rohit
+1111,2025-08-25,Aditya,Bengaluru,South,Grocery,Rice Bag,2,1800,0,3600.0,3000,600.0,Credit Card,Megha
+1112,2025-08-30,Karthik,Patna,East,Clothing,Jacket,4,3500,15,11900.0,9600,2300.0,Cash,Rohit
+1113,2025-03-11,Vivaan,Mangaluru,South,Grocery,Cooking Oil,5,1500,20,6000.0,6000,0.0,Debit Card,Vikram
+1114,2025-10-28,Akash,Mumbai,West,Clothing,Shirt,3,1200,10,3240.0,2100,1140.0,Cash,Rahul
+1115,2025-10-06,Pooja,Ahmedabad,West,Grocery,Tea Powder,3,650,20,1560.0,1440,120.0,Cash,Ananya
+1116,2025-04-30,Aisha,Bhubaneswar,East,Furniture,Study Table,5,9000,15,38250.0,35000,3250.0,UPI,Ananya
+1117,2025-09-11,Aarav,Chandigarh,North,Grocery,Sugar,4,700,5,2660.0,2240,420.0,Credit Card,Rohit
+1118,2025-09-27,Neha,Delhi,North,Clothing,Shirt,4,1200,0,4800.0,2800,2000.0,UPI,Rahul
+1119,2025-06-23,Eshwar,Pune,West,Furniture,Office Chair,4,7000,10,25200.0,20800,4400.0,Cash,Sneha
+1120,2025-10-05,Aarav,Bhubaneswar,East,Clothing,Shoes,3,4000,15,10200.0,8400,1800.0,Net Banking,Sneha
+1121,2025-02-20,Shraddha,Hubballi,South,Clothing,Jeans,1,2200,15,1870.0,1400,470.0,UPI,Megha
+1122,2025-01-29,Priya,Mangaluru,South,Clothing,Shirt,1,1200,10,1080.0,700,380.0,Debit Card,Ananya
+1123,2025-10-17,Prajwal,Pune,West,Furniture,Study Table,5,9000,15,38250.0,35000,3250.0,Credit Card,Rahul
+1124,2025-12-16,Karthik,Mangaluru,South,Electronics,Smart Watch,4,6000,20,19200.0,17200,2000.0,Cash,Nisha
+1125,2025-05-11,Prajwal,Mangaluru,South,Furniture,Bookshelf,3,6500,15,16575.0,14400,2175.0,UPI,Megha
+1126,2025-06-26,Akash,Patna,East,Clothing,Jeans,1,2200,15,1870.0,1400,470.0,Debit Card,Vikram
+1127,2025-07-16,Kavya,Chandigarh,North,Clothing,Shoes,3,4000,5,11400.0,8400,3000.0,UPI,Priya
+1128,2025-12-04,Pooja,Pune,West,Clothing,Jacket,3,3500,0,10500.0,7200,3300.0,Debit Card,Amit
+1129,2025-04-28,Eshwar,Delhi,North,Electronics,Smart Watch,4,6000,10,21600.0,17200,4400.0,Debit Card,Priya
+1130,2025-11-18,Shraddha,Lucknow,North,Furniture,Sofa,2,32000,0,64000.0,52000,12000.0,UPI,Kiran
+1131,2025-03-09,Vivaan,Kolkata,East,Grocery,Rice Bag,5,1800,10,8100.0,7500,600.0,Debit Card,Ananya
+1132,2025-10-04,Megha,Chandigarh,North,Grocery,Cooking Oil,2,1500,5,2850.0,2400,450.0,Net Banking,Rohit
+1133,2025-06-01,Sneha,Patna,East,Clothing,Jeans,3,2200,15,5610.0,4200,1410.0,UPI,Megha
+1134,2025-07-07,Vivaan,Mysuru,South,Furniture,Study Table,4,9000,20,28800.0,28000,800.0,Cash,Amit
+1135,2025-10-27,Pooja,Belagavi,South,Electronics,Headphones,3,2500,10,6750.0,5100,1650.0,Debit Card,Sneha
+1136,2025-10-15,Sneha,Lucknow,North,Furniture,Bookshelf,1,6500,20,5200.0,4800,400.0,Net Banking,Priya
+1137,2025-03-01,Sai,Lucknow,North,Electronics,Headphones,3,2500,15,6375.0,5100,1275.0,UPI,Amit
+1138,2025-10-03,Sai,Belagavi,South,Grocery,Rice Bag,1,1800,5,1710.0,1500,210.0,Cash,Megha
+1139,2025-09-08,Eshwar,Mumbai,West,Grocery,Cooking Oil,4,1500,0,6000.0,4800,1200.0,Cash,Kiran
+1140,2025-05-01,Megha,Bengaluru,South,Clothing,Jeans,4,2200,15,7480.0,5600,1880.0,UPI,Ananya
+1141,2025-04-08,Aditya,Jaipur,North,Clothing,Shirt,4,1200,10,4320.0,2800,1520.0,Cash,Sneha
+1142,2025-05-05,Sai,Lucknow,North,Furniture,Office Chair,1,7000,10,6300.0,5200,1100.0,Net Banking,Priya
+1143,2025-03-17,Eshwar,Mysuru,South,Furniture,Study Table,2,9000,10,16200.0,14000,2200.0,UPI,Kiran
+1144,2025-03-31,Aditya,Bhubaneswar,East,Furniture,Study Table,5,9000,10,40500.0,35000,5500.0,UPI,Rahul
+1145,2025-01-09,Rohan,Bengaluru,South,Clothing,Jeans,5,2200,10,9900.0,7000,2900.0,Debit Card,Amit
+1146,2025-08-18,Megha,Mangaluru,South,Grocery,Rice Bag,1,1800,15,1530.0,1500,30.0,Net Banking,Nisha
+1147,2025-12-04,Harsha,Mysuru,South,Grocery,Cooking Oil,5,1500,0,7500.0,6000,1500.0,Debit Card,Megha
+1148,2025-08-07,Prajwal,Lucknow,North,Electronics,Laptop,4,55000,15,187000.0,168000,19000.0,UPI,Megha
+1149,2025-11-08,Sai,Chandigarh,North,Grocery,Rice Bag,1,1800,10,1620.0,1500,120.0,UPI,Rahul
+1150,2025-05-31,Neha,Belagavi,South,Clothing,Shoes,5,4000,20,16000.0,14000,2000.0,Net Banking,Nisha
+1151,2025-08-09,Neha,Pune,West,Electronics,Laptop,5,55000,5,261250.0,210000,51250.0,Credit Card,Vikram
+1152,2025-06-10,Aisha,Mumbai,West,Grocery,Sugar,4,700,0,2800.0,2240,560.0,Debit Card,Kiran
+1153,2025-02-13,Vivaan,Mumbai,West,Furniture,Bookshelf,1,6500,0,6500.0,4800,1700.0,Cash,Sneha
+1154,2025-10-28,Samarth,Chandigarh,North,Clothing,Jeans,5,2200,0,11000.0,7000,4000.0,Net Banking,Ananya
+1155,2025-01-27,Priya,Lucknow,North,Electronics,Headphones,3,2500,15,6375.0,5100,1275.0,Net Banking,Kiran
+1156,2025-03-21,Prajwal,Mumbai,West,Electronics,Smart Watch,5,6000,5,28500.0,21500,7000.0,Cash,Priya
+1157,2025-02-28,Ananya,Bhubaneswar,East,Electronics,Smart TV,5,45000,10,202500.0,180000,22500.0,Net Banking,Priya
+1158,2025-01-15,Rohan,Kolkata,East,Grocery,Rice Bag,5,1800,10,8100.0,7500,600.0,Debit Card,Kiran
+1159,2025-03-15,Akash,Patna,East,Clothing,Jacket,1,3500,5,3325.0,2400,925.0,Cash,Sneha
+1160,2025-07-12,Aisha,Mangaluru,South,Electronics,Laptop,5,55000,5,261250.0,210000,51250.0,Cash,Ananya
+1161,2025-11-02,Vivaan,Mangaluru,South,Clothing,Jacket,3,3500,20,8400.0,7200,1200.0,UPI,Rahul
+1162,2025-12-05,Aisha,Mangaluru,South,Electronics,Laptop,3,55000,15,140250.0,126000,14250.0,Cash,Nisha
+1163,2025-02-28,Megha,Ahmedabad,West,Grocery,Tea Powder,2,650,20,1040.0,960,80.0,Cash,Sneha
+1164,2025-07-22,Eshwar,Belagavi,South,Grocery,Tea Powder,1,650,5,617.5,480,137.5,UPI,Amit
+1165,2025-05-29,Sneha,Hubballi,South,Clothing,Jeans,2,2200,10,3960.0,2800,1160.0,UPI,Amit
+1166,2025-09-30,Karthik,Ahmedabad,West,Grocery,Cooking Oil,2,1500,15,2550.0,2400,150.0,Net Banking,Rohit
+1167,2025-08-12,Arjun,Bhubaneswar,East,Clothing,Shirt,4,1200,0,4800.0,2800,2000.0,Cash,Sneha
+1168,2025-12-30,Shraddha,Bhubaneswar,East,Clothing,Shoes,5,4000,15,17000.0,14000,3000.0,Cash,Kiran
+1169,2025-11-13,Neha,Mysuru,South,Grocery,Rice Bag,3,1800,5,5130.0,4500,630.0,Debit Card,Sneha
+1170,2025-07-25,Harsha,Pune,West,Electronics,Mobile,4,22000,20,70400.0,68000,2400.0,UPI,Vikram
+1171,2025-03-28,Vivaan,Bhubaneswar,East,Clothing,Jacket,2,3500,10,6300.0,4800,1500.0,Net Banking,Sneha
+1172,2025-05-01,Aditya,Jaipur,North,Furniture,Sofa,3,32000,5,91200.0,78000,13200.0,Credit Card,Kiran
+1173,2025-11-18,Kavya,Hubballi,South,Furniture,Study Table,1,9000,5,8550.0,7000,1550.0,Cash,Nisha
+1174,2025-08-14,Vivaan,Kolkata,East,Grocery,Tea Powder,3,650,5,1852.5,1440,412.5,Cash,Megha
+1175,2025-06-30,Harsha,Lucknow,North,Clothing,Jacket,5,3500,0,17500.0,12000,5500.0,UPI,Kiran
+1176,2025-05-27,Vivaan,Ahmedabad,West,Grocery,Rice Bag,1,1800,10,1620.0,1500,120.0,UPI,Nisha
+1177,2025-01-22,Neha,Delhi,North,Grocery,Sugar,5,700,20,2800.0,2800,0.0,Net Banking,Priya
+1178,2025-02-22,Sneha,Mumbai,West,Grocery,Cooking Oil,1,1500,15,1275.0,1200,75.0,UPI,Rohit
+1179,2025-08-13,Harsha,Lucknow,North,Furniture,Office Chair,2,7000,15,11900.0,10400,1500.0,Net Banking,Nisha
+1180,2025-07-29,Sneha,Mangaluru,South,Clothing,Jacket,3,3500,15,8925.0,7200,1725.0,Net Banking,Amit
+1181,2025-10-13,Prajwal,Kolkata,East,Clothing,Shirt,3,1200,0,3600.0,2100,1500.0,Cash,Kiran
+1182,2025-12-06,Sai,Belagavi,South,Furniture,Sofa,1,32000,20,25600.0,26000,-400.0,Debit Card,Kiran
+1183,2025-06-08,Samarth,Lucknow,North,Grocery,Cooking Oil,5,1500,0,7500.0,6000,1500.0,Cash,Ananya
+1184,2025-07-05,Arjun,Bhubaneswar,East,Furniture,Office Chair,4,7000,20,22400.0,20800,1600.0,Debit Card,Kiran
+1185,2025-04-26,Sai,Mangaluru,South,Furniture,Sofa,4,32000,5,121600.0,104000,17600.0,Credit Card,Sneha
+1186,2025-01-20,Prajwal,Belagavi,South,Electronics,Smart Watch,5,6000,20,24000.0,21500,2500.0,Debit Card,Nisha
+1187,2025-12-21,Eshwar,Mangaluru,South,Grocery,Cooking Oil,2,1500,5,2850.0,2400,450.0,Credit Card,Megha
+1188,2025-11-09,Priya,Bengaluru,South,Grocery,Tea Powder,2,650,15,1105.0,960,145.0,Cash,Priya
+1189,2025-07-08,Prajwal,Jaipur,North,Furniture,Sofa,4,32000,5,121600.0,104000,17600.0,Net Banking,Megha
+1190,2025-08-03,Rohan,Ahmedabad,West,Clothing,Shoes,5,4000,20,16000.0,14000,2000.0,Credit Card,Nisha
+1191,2025-10-11,Aditya,Mangaluru,South,Clothing,Shirt,4,1200,10,4320.0,2800,1520.0,Net Banking,Sneha
+1192,2025-09-20,Sai,Belagavi,South,Electronics,Mobile,3,22000,15,56100.0,51000,5100.0,Cash,Sneha
+1193,2025-08-01,Aarav,Patna,East,Furniture,Bookshelf,3,6500,0,19500.0,14400,5100.0,Cash,Rohit
+1194,2025-04-25,Arjun,Mumbai,West,Furniture,Bookshelf,1,6500,10,5850.0,4800,1050.0,Debit Card,Sneha
+1195,2025-05-27,Kavya,Bhubaneswar,East,Clothing,Jeans,2,2200,0,4400.0,2800,1600.0,Credit Card,Megha
+1196,2025-04-21,Sai,Ahmedabad,West,Electronics,Laptop,1,55000,10,49500.0,42000,7500.0,Net Banking,Nisha
+1197,2025-06-04,Aditya,Jaipur,North,Grocery,Rice Bag,3,1800,5,5130.0,4500,630.0,UPI,Priya
+1198,2025-11-02,Samarth,Pune,West,Grocery,Rice Bag,1,1800,15,1530.0,1500,30.0,UPI,Rohit
+1199,2025-01-01,Eshwar,Delhi,North,Furniture,Study Table,3,9000,15,22950.0,21000,1950.0,Debit Card,Priya
+1200,2025-07-04,Vivaan,Delhi,North,Grocery,Cooking Oil,1,1500,20,1200.0,1200,0.0,Net Banking,Rohit
+1201,2025-11-22,Pooja,Jaipur,North,Electronics,Headphones,4,2500,0,10000.0,6800,3200.0,Debit Card,Kiran
+1202,2025-05-04,Prajwal,Chandigarh,North,Electronics,Smart TV,1,45000,10,40500.0,36000,4500.0,UPI,Nisha
+1203,2025-10-07,Sneha,Chandigarh,North,Clothing,Jeans,1,2200,10,1980.0,1400,580.0,Credit Card,Megha
+1204,2025-08-23,Aarav,Chandigarh,North,Grocery,Cooking Oil,2,1500,0,3000.0,2400,600.0,Debit Card,Priya
+1205,2025-09-21,Pooja,Bengaluru,South,Furniture,Office Chair,3,7000,10,18900.0,15600,3300.0,Net Banking,Megha
+1206,2025-01-25,Shraddha,Belagavi,South,Electronics,Mobile,3,22000,10,59400.0,51000,8400.0,Debit Card,Kiran
+1207,2025-07-17,Sneha,Mysuru,South,Clothing,Shoes,4,4000,15,13600.0,11200,2400.0,Credit Card,Megha
+1208,2025-02-12,Aisha,Chandigarh,North,Grocery,Tea Powder,5,650,10,2925.0,2400,525.0,UPI,Vikram
+1209,2025-02-10,Sneha,Delhi,North,Furniture,Sofa,3,32000,0,96000.0,78000,18000.0,Debit Card,Kiran
+1210,2025-08-17,Aarav,Ahmedabad,West,Grocery,Cooking Oil,4,1500,10,5400.0,4800,600.0,Debit Card,Nisha
+1211,2025-07-06,Harsha,Pune,West,Clothing,Shirt,1,1200,15,1020.0,700,320.0,Credit Card,Amit
+1212,2025-05-01,Shraddha,Mangaluru,South,Grocery,Rice Bag,2,1800,0,3600.0,3000,600.0,Debit Card,Ananya
+1213,2025-07-09,Megha,Pune,West,Electronics,Smart Watch,2,6000,15,10200.0,8600,1600.0,Cash,Sneha
+1214,2025-11-29,Ananya,Delhi,North,Furniture,Sofa,4,32000,10,115200.0,104000,11200.0,Credit Card,Sneha
+1215,2025-10-15,Aditya,Bengaluru,South,Furniture,Bookshelf,5,6500,15,27625.0,24000,3625.0,Debit Card,Kiran
+1216,2025-12-22,Kavya,Chandigarh,North,Grocery,Cooking Oil,5,1500,10,6750.0,6000,750.0,Credit Card,Sneha
+1217,2025-02-14,Prajwal,Mangaluru,South,Electronics,Headphones,2,2500,15,4250.0,3400,850.0,Debit Card,Ananya
+1218,2025-06-03,Rohan,Chandigarh,North,Electronics,Smart Watch,5,6000,10,27000.0,21500,5500.0,Credit Card,Ananya
+1219,2025-05-02,Kavya,Jaipur,North,Furniture,Office Chair,2,7000,5,13300.0,10400,2900.0,UPI,Ananya
+1220,2025-11-10,Vivaan,Jaipur,North,Clothing,Shoes,5,4000,5,19000.0,14000,5000.0,UPI,Kiran
+1221,2025-02-07,Sai,Pune,West,Grocery,Sugar,4,700,20,2240.0,2240,0.0,Debit Card,Sneha
+1222,2025-11-24,Akash,Ahmedabad,West,Grocery,Tea Powder,2,650,20,1040.0,960,80.0,Credit Card,Rahul
+1223,2025-06-05,Rohan,Pune,West,Electronics,Laptop,5,55000,5,261250.0,210000,51250.0,Credit Card,Ananya
+1224,2025-02-10,Ananya,Patna,East,Furniture,Sofa,5,32000,10,144000.0,130000,14000.0,Credit Card,Rohit
+1225,2025-02-17,Harsha,Belagavi,South,Furniture,Sofa,5,32000,20,128000.0,130000,-2000.0,Credit Card,Nisha
+1226,2025-06-22,Akash,Delhi,North,Furniture,Study Table,5,9000,20,36000.0,35000,1000.0,UPI,Amit
+1227,2025-10-20,Aisha,Mysuru,South,Electronics,Smart Watch,3,6000,5,17100.0,12900,4200.0,Net Banking,Amit
+1228,2025-12-17,Pooja,Ahmedabad,West,Clothing,Jacket,4,3500,5,13300.0,9600,3700.0,Debit Card,Megha
+1229,2025-09-05,Neha,Mysuru,South,Electronics,Mobile,4,22000,15,74800.0,68000,6800.0,Credit Card,Ananya
+1230,2025-07-24,Sai,Delhi,North,Furniture,Sofa,3,32000,10,86400.0,78000,8400.0,Debit Card,Rohit
+1231,2025-03-04,Ananya,Jaipur,North,Electronics,Smart TV,2,45000,15,76500.0,72000,4500.0,Unknown,Priya
+1232,2025-11-12,Aisha,Mangaluru,South,Electronics,Laptop,3,55000,15,140250.0,126000,14250.0,Credit Card,Rahul
+1233,2025-09-13,Harsha,Bhubaneswar,East,Clothing,Jacket,2,3500,5,6650.0,4800,1850.0,Cash,Megha
+1234,2025-07-21,Harsha,Patna,East,Clothing,Shoes,1,4000,0,4000.0,2800,1200.0,Cash,Priya
+1235,2025-09-11,Eshwar,Hubballi,South,Clothing,Shirt,1,1200,10,1080.0,700,380.0,Unknown,Kiran
+1236,2025-05-16,Megha,Jaipur,North,Electronics,Laptop,4,55000,5,209000.0,168000,41000.0,Cash,Ananya
+1237,2025-04-10,Megha,Bengaluru,South,Grocery,Rice Bag,5,1800,20,7200.0,7500,-300.0,Net Banking,Kiran
+1238,2025-11-16,Prajwal,Mysuru,South,Grocery,Sugar,5,700,10,3150.0,2800,350.0,Net Banking,Sneha
+1239,2025-10-13,Megha,Mangaluru,South,Electronics,Headphones,3,2500,10,6750.0,5100,1650.0,Credit Card,Priya
+1240,2025-03-12,Sneha,Delhi,North,Grocery,Rice Bag,1,1800,0,1800.0,1500,300.0,Cash,Rohit
+1241,2025-06-13,Rohan,Ahmedabad,West,Furniture,Study Table,3,9000,20,21600.0,21000,600.0,Cash,Nisha
+1242,2025-09-30,Kavya,Chandigarh,North,Clothing,Jacket,5,3500,20,14000.0,12000,2000.0,Net Banking,Kiran
+1243,2025-08-02,Akash,Ahmedabad,West,Electronics,Smart TV,3,45000,0,135000.0,108000,27000.0,Debit Card,Amit
+1244,2025-04-27,Aarav,Delhi,North,Grocery,Tea Powder,5,650,20,2600.0,2400,200.0,Net Banking,Megha
+1245,2025-10-21,Aditya,Mangaluru,South,Grocery,Cooking Oil,2,1500,0,3000.0,2400,600.0,Credit Card,Amit
+1246,2025-12-20,Rahul,Ahmedabad,West,Clothing,Shoes,2,4000,15,6800.0,5600,1200.0,Cash,Rohit
+1247,2025-04-17,Samarth,Kolkata,East,Grocery,Rice Bag,2,1800,20,2880.0,3000,-120.0,Debit Card,Megha
+1248,2025-09-30,Sneha,Jaipur,North,Grocery,Tea Powder,2,650,15,1105.0,960,145.0,Net Banking,Ananya
+1249,2025-05-23,Samarth,Lucknow,North,Clothing,Shoes,2,4000,5,7600.0,5600,2000.0,Debit Card,Priya
+1250,2025-09-03,Megha,Belagavi,South,Clothing,Jeans,4,2200,10,7920.0,5600,2320.0,Net Banking,Kiran
+1251,2025-07-22,Megha,Belagavi,South,Electronics,Smart Watch,5,6000,15,25500.0,21500,4000.0,Credit Card,Kiran
+1252,2025-12-02,Ananya,Bengaluru,South,Clothing,Shirt,3,1200,15,3060.0,2100,960.0,Cash,Priya
+1253,2025-11-12,Akash,Hubballi,South,Clothing,Jacket,2,3500,0,7000.0,4800,2200.0,Credit Card,Priya
+1254,2025-07-31,Sneha,Bengaluru,South,Furniture,Study Table,1,9000,0,9000.0,7000,2000.0,Cash,Sneha
+1255,2025-07-28,Shraddha,Lucknow,North,Furniture,Office Chair,5,7000,5,33250.0,26000,7250.0,Cash,Megha
+1256,2025-11-27,Aarav,Lucknow,North,Furniture,Sofa,3,32000,10,86400.0,78000,1500.0,UPI,Nisha
+1257,2025-01-19,Pooja,Hubballi,South,Electronics,Mobile,4,22000,5,83600.0,68000,15600.0,Cash,Rahul
+1258,2025-10-18,Eshwar,Patna,East,Clothing,Shirt,1,1200,10,1080.0,700,380.0,UPI,Ananya
+1259,2025-08-28,Ananya,Belagavi,South,Grocery,Sugar,2,700,20,1120.0,1120,1500.0,Credit Card,Sneha
+1260,2025-01-08,Sneha,Mumbai,West,Furniture,Bookshelf,3,6500,5,18525.0,14400,4125.0,Debit Card,Nisha
+1261,2025-08-07,Harsha,Lucknow,North,Furniture,Study Table,5,9000,15,38250.0,35000,3250.0,Debit Card,Sneha
+1262,2025-06-15,Karthik,Pune,West,Electronics,Mobile,2,22000,15,37400.0,34000,3400.0,UPI,Kiran
+1263,2025-06-04,Akash,Pune,West,Furniture,Bookshelf,3,6500,10,17550.0,14400,3150.0,Net Banking,Amit
+1264,2025-08-27,Priya,Belagavi,South,Clothing,Jeans,1,2200,0,2200.0,1400,800.0,Credit Card,Vikram
+1265,2025-11-11,Karthik,Lucknow,North,Clothing,Shirt,3,1200,10,3240.0,2100,1140.0,Credit Card,Rahul
+1266,2025-08-01,Samarth,Ahmedabad,West,Furniture,Bookshelf,5,6500,10,29250.0,24000,5250.0,Cash,Rohit
+1267,2025-09-27,Neha,Kolkata,East,Furniture,Study Table,5,9000,0,45000.0,35000,10000.0,Net Banking,Ananya
+1268,2025-04-14,Akash,Mysuru,South,Electronics,Laptop,5,55000,20,220000.0,210000,10000.0,Net Banking,Rahul
+1269,2025-10-26,Kavya,Mangaluru,South,Clothing,Shoes,1,4000,5,3800.0,2800,1000.0,UPI,Rohit
+1270,2025-08-01,Neha,Ahmedabad,West,Electronics,Headphones,2,2500,20,4000.0,3400,600.0,Net Banking,Amit
+1271,2025-05-11,Arjun,Jaipur,North,Grocery,Tea Powder,1,650,15,552.5,480,72.5,Credit Card,Nisha
+1272,2025-10-05,Aarav,Mysuru,South,Electronics,Headphones,3,2500,0,7500.0,5100,1500.0,UPI,Megha
+1273,2025-11-25,Shraddha,Bengaluru,South,Clothing,Shoes,2,4000,5,7600.0,5600,2000.0,Cash,Ananya
+1274,2025-02-11,Prajwal,Patna,East,Grocery,Sugar,4,700,15,2380.0,2240,140.0,Net Banking,Rahul
+1275,2025-07-21,Harsha,Lucknow,North,Clothing,Shirt,2,1200,20,1920.0,1400,520.0,Credit Card,Priya
+1276,2025-12-11,Samarth,Bhubaneswar,East,Electronics,Laptop,3,55000,15,140250.0,126000,14250.0,Cash,Rohit
+1277,2025-03-21,Ananya,Pune,West,Furniture,Study Table,4,9000,10,32400.0,28000,4400.0,Credit Card,Sneha
+1278,2025-02-04,Aditya,Bengaluru,South,Grocery,Rice Bag,2,1800,5,3420.0,3000,420.0,Net Banking,Amit
+1279,2025-08-13,Karthik,Ahmedabad,West,Electronics,Mobile,1,22000,15,18700.0,17000,1700.0,Net Banking,Priya
+1280,2025-04-30,Akash,Kolkata,East,Electronics,Mobile,5,22000,10,99000.0,85000,14000.0,Debit Card,Nisha
+1281,2025-12-05,Harsha,Delhi,North,Clothing,Jeans,3,2200,5,6270.0,4200,2070.0,Credit Card,Vikram
+1282,2025-03-31,Shraddha,Belagavi,South,Clothing,Shirt,5,1200,20,4800.0,3500,1300.0,Cash,Rohit
+1283,2025-06-13,Aisha,Ahmedabad,West,Electronics,Smart TV,4,45000,20,144000.0,144000,0.0,Cash,Rahul
+1284,2025-05-04,Karthik,Belagavi,South,Grocery,Cooking Oil,5,1500,15,6375.0,6000,375.0,Debit Card,Rahul
+1285,2025-08-02,Samarth,Kolkata,East,Grocery,Rice Bag,5,1800,15,7650.0,7500,150.0,Net Banking,Rahul
+1286,2025-11-28,Vivaan,Pune,West,Furniture,Sofa,2,32000,10,57600.0,52000,5600.0,Cash,Ananya
+1287,2025-12-11,Eshwar,Mysuru,South,Furniture,Office Chair,3,7000,15,17850.0,15600,2250.0,Net Banking,Amit
+1288,2025-04-22,Kavya,Bhubaneswar,East,Electronics,Mobile,5,22000,20,88000.0,85000,3000.0,Credit Card,Ananya
+1289,2025-09-03,Karthik,Belagavi,South,Electronics,Mobile,2,22000,0,44000.0,34000,10000.0,Net Banking,Priya
+1290,2025-08-27,Samarth,Pune,West,Furniture,Sofa,3,32000,15,81600.0,78000,3600.0,Debit Card,Kiran
+1291,2025-08-29,Sneha,Belagavi,South,Clothing,Shoes,4,4000,0,16000.0,11200,4800.0,Credit Card,Ananya
+1292,2025-03-16,Arjun,Mumbai,West,Grocery,Rice Bag,5,1800,5,8550.0,7500,1050.0,Debit Card,Rohit
+1293,2025-06-18,Karthik,Patna,East,Grocery,Tea Powder,2,650,5,1235.0,960,275.0,Cash,Nisha
+1294,2025-05-12,Kavya,Bhubaneswar,East,Furniture,Bookshelf,5,6500,10,29250.0,24000,5250.0,Cash,Megha
+1295,2025-09-08,Rohan,Mangaluru,South,Clothing,Jeans,2,2200,20,3520.0,2800,720.0,Net Banking,Amit
+1296,2025-07-31,Sai,Jaipur,North,Electronics,Laptop,1,55000,0,55000.0,42000,13000.0,Credit Card,Sneha
+1297,2025-08-22,Megha,Chandigarh,North,Furniture,Office Chair,2,7000,20,11200.0,10400,800.0,UPI,Nisha
+1298,2025-09-30,Samarth,Lucknow,North,Grocery,Sugar,1,700,0,700.0,560,140.0,Cash,Amit
+1299,2025-12-24,Prajwal,Bengaluru,South,Clothing,Jacket,1,3500,20,2800.0,2400,400.0,Cash,Rahul
+1300,2025-04-09,Eshwar,Mysuru,South,Electronics,Smart Watch,2,6000,5,11400.0,8600,2800.0,Net Banking,Kiran
+1301,2025-07-11,Pooja,Bhubaneswar,East,Clothing,Jacket,4,3500,0,14000.0,9600,4400.0,Cash,Nisha
+1302,2025-02-17,Pooja,Hubballi,South,Furniture,Sofa,1,32000,0,32000.0,26000,1500.0,Unknown,Vikram
+1303,2025-02-12,Kavya,Jaipur,North,Grocery,Rice Bag,1,1800,5,1710.0,1500,210.0,Cash,Ananya
+1304,2025-04-19,Akash,Delhi,North,Electronics,Smart Watch,1,6000,5,5700.0,4300,1400.0,Cash,Kiran
+1305,2025-12-03,Aarav,Bengaluru,South,Electronics,Smart TV,5,45000,20,180000.0,180000,0.0,Credit Card,Ananya
+1306,2025-06-03,Rohan,Bengaluru,South,Furniture,Study Table,4,9000,0,36000.0,28000,8000.0,Net Banking,Priya
+1307,2025-12-19,Vivaan,Delhi,North,Grocery,Tea Powder,4,650,5,2470.0,1920,550.0,Net Banking,Ananya
+1308,2025-06-24,Eshwar,Bengaluru,South,Electronics,Headphones,2,2500,0,5000.0,3400,1600.0,Net Banking,Nisha
+1309,2025-09-09,Karthik,Pune,West,Clothing,Shirt,3,1200,15,3060.0,2100,960.0,Debit Card,Rohit
+1310,2025-02-13,Eshwar,Pune,West,Grocery,Cooking Oil,5,1500,15,6375.0,6000,375.0,Debit Card,Priya
+1311,2025-07-14,Shraddha,Chandigarh,North,Electronics,Laptop,3,55000,5,156750.0,126000,30750.0,Credit Card,Vikram
+1312,2025-06-07,Neha,Mumbai,West,Clothing,Shirt,1,1200,0,1200.0,700,500.0,Debit Card,Kiran
+1313,2025-08-18,Samarth,Mysuru,South,Furniture,Office Chair,2,7000,15,11900.0,10400,1500.0,Net Banking,Rohit
+1314,2025-10-11,Vivaan,Pune,West,Electronics,Laptop,1,55000,10,49500.0,42000,7500.0,Net Banking,Nisha
+1315,2025-07-31,Pooja,Kolkata,East,Clothing,Shoes,1,4000,10,3600.0,2800,800.0,UPI,Rohit
+1316,2025-03-13,Ananya,Patna,East,Furniture,Study Table,4,9000,5,34200.0,28000,6200.0,Debit Card,Kiran
+1317,2025-05-22,Aisha,Ahmedabad,West,Furniture,Office Chair,2,7000,15,11900.0,10400,1500.0,Debit Card,Megha
+1318,2025-11-17,Kavya,Kolkata,East,Electronics,Smart TV,3,45000,5,128250.0,108000,20250.0,Net Banking,Nisha
+1319,2025-01-04,Pooja,Hubballi,South,Grocery,Rice Bag,2,1800,10,3240.0,3000,240.0,Debit Card,Nisha
+1320,2025-11-30,Eshwar,Pune,West,Clothing,Shoes,3,4000,15,10200.0,8400,1800.0,Credit Card,Kiran
+1321,2025-07-23,Sneha,Mumbai,West,Furniture,Bookshelf,3,6500,5,18525.0,14400,4125.0,Debit Card,Megha
+1322,2025-07-21,Megha,Delhi,North,Furniture,Sofa,4,32000,10,115200.0,104000,11200.0,UPI,Nisha
+1323,2025-08-13,Priya,Hubballi,South,Furniture,Office Chair,4,7000,5,26600.0,20800,5800.0,UPI,Vikram
+1324,2025-05-10,Prajwal,Lucknow,North,Grocery,Cooking Oil,3,1500,5,4275.0,3600,675.0,Credit Card,Vikram
+1325,2025-09-03,Akash,Kolkata,East,Grocery,Rice Bag,4,1800,20,5760.0,6000,-240.0,Unknown,Rohit
+1326,2025-11-01,Shraddha,Jaipur,North,Grocery,Rice Bag,3,1800,20,4320.0,4500,-180.0,UPI,Sneha
+1327,2025-01-23,Akash,Kolkata,East,Furniture,Sofa,2,32000,20,51200.0,52000,-800.0,Cash,Ananya
+1328,2025-05-13,Karthik,Kolkata,East,Grocery,Rice Bag,1,1800,0,1800.0,1500,300.0,Net Banking,Rohit
+1329,2025-08-26,Prajwal,Jaipur,North,Furniture,Bookshelf,3,6500,15,16575.0,14400,2175.0,Net Banking,Rohit
+1330,2025-06-01,Aisha,Mangaluru,South,Clothing,Shirt,4,1200,0,4800.0,2800,2000.0,UPI,Sneha
+1331,2025-08-22,Rahul,Bhubaneswar,East,Furniture,Sofa,3,32000,10,86400.0,78000,8400.0,Net Banking,Megha
+1332,2025-06-13,Vivaan,Mumbai,West,Grocery,Rice Bag,4,1800,15,6120.0,6000,120.0,Debit Card,Amit
+1333,2025-12-13,Rohan,Kolkata,East,Electronics,Laptop,3,55000,0,165000.0,126000,39000.0,Credit Card,Rohit
+1334,2025-08-25,Karthik,Mangaluru,South,Furniture,Sofa,5,32000,15,136000.0,130000,6000.0,Cash,Rahul
+1335,2025-04-12,Neha,Mangaluru,South,Grocery,Sugar,1,700,20,560.0,560,0.0,Net Banking,Vikram
+1336,2025-12-27,Vivaan,Pune,West,Electronics,Mobile,2,22000,10,39600.0,34000,5600.0,Net Banking,Sneha
+1337,2025-08-23,Aditya,Kolkata,East,Furniture,Sofa,3,32000,5,91200.0,78000,13200.0,Debit Card,Megha
+1338,2025-10-28,Aditya,Jaipur,North,Clothing,Shoes,5,4000,15,17000.0,14000,1500.0,Debit Card,Ananya
+1339,2025-10-30,Vivaan,Bhubaneswar,East,Grocery,Cooking Oil,3,1500,20,3600.0,3600,0.0,Credit Card,Ananya
+1340,2025-07-11,Sai,Mysuru,South,Furniture,Sofa,1,32000,5,30400.0,26000,4400.0,Net Banking,Vikram
+1341,2025-09-07,Shraddha,Pune,West,Furniture,Bookshelf,4,6500,5,24700.0,19200,5500.0,Net Banking,Rahul
+1342,2025-04-06,Sneha,Jaipur,North,Furniture,Bookshelf,3,6500,5,18525.0,14400,4125.0,Cash,Nisha
+1343,2025-04-10,Pooja,Bengaluru,South,Clothing,Shirt,4,1200,5,4560.0,2800,1760.0,Net Banking,Rohit
+1344,2025-12-30,Neha,Lucknow,North,Grocery,Sugar,4,700,15,2380.0,2240,140.0,Cash,Rahul
+1345,2025-05-21,Karthik,Mysuru,South,Electronics,Mobile,3,22000,0,66000.0,51000,15000.0,Unknown,Kiran
+1346,2025-02-27,Akash,Mangaluru,South,Grocery,Sugar,5,700,20,2800.0,2800,0.0,UPI,Kiran
+1347,2025-04-22,Aisha,Kolkata,East,Clothing,Shirt,4,1200,20,3840.0,2800,1040.0,UPI,Priya
+1348,2025-02-14,Neha,Belagavi,South,Electronics,Headphones,3,2500,10,6750.0,5100,1650.0,UPI,Priya
+1349,2025-03-13,Rahul,Hubballi,South,Clothing,Shoes,2,4000,20,6400.0,5600,800.0,Credit Card,Amit
+1350,2025-03-28,Sneha,Delhi,North,Clothing,Jacket,5,3500,20,14000.0,12000,2000.0,Debit Card,Kiran
+1351,2025-01-31,Ananya,Delhi,North,Clothing,Shirt,2,1200,15,2040.0,1400,640.0,Credit Card,Rahul
+1352,2025-09-08,Sai,Hubballi,South,Furniture,Sofa,2,32000,15,54400.0,52000,2400.0,Net Banking,Kiran
+1353,2025-11-21,Vivaan,Lucknow,North,Grocery,Sugar,4,700,0,2800.0,2240,560.0,Cash,Rohit
+1354,2025-06-17,Akash,Chandigarh,North,Clothing,Jacket,4,3500,15,11900.0,9600,2300.0,UPI,Sneha
+1355,2025-07-23,Rahul,Chandigarh,North,Grocery,Tea Powder,1,650,20,520.0,480,40.0,Cash,Priya
+1356,2025-10-08,Akash,Ahmedabad,West,Clothing,Jacket,3,3500,10,9450.0,7200,2250.0,Credit Card,Nisha
+1357,2025-02-20,Shraddha,Bhubaneswar,East,Grocery,Tea Powder,1,650,0,650.0,480,170.0,Cash,Amit
+1358,2025-08-08,Rahul,Mysuru,South,Furniture,Bookshelf,4,6500,0,26000.0,19200,6800.0,Credit Card,Kiran
+1359,2025-02-12,Megha,Mangaluru,South,Clothing,Shirt,3,1200,10,3240.0,2100,1140.0,Credit Card,Amit
+1360,2025-12-27,Aditya,Pune,West,Clothing,Jeans,4,2200,0,8800.0,5600,3200.0,UPI,Priya
+1361,2025-09-23,Prajwal,Ahmedabad,West,Electronics,Mobile,5,22000,5,104500.0,85000,19500.0,Cash,Amit
+1362,2025-09-02,Vivaan,Bengaluru,South,Clothing,Shirt,4,1200,5,4560.0,2800,1760.0,Credit Card,Vikram
+1363,2025-06-03,Sai,Mysuru,South,Electronics,Laptop,3,55000,10,148500.0,126000,22500.0,Cash,Rahul
+1364,2025-01-05,Eshwar,Lucknow,North,Furniture,Office Chair,5,7000,20,28000.0,26000,2000.0,Credit Card,Megha
+1365,2025-12-18,Neha,Mumbai,West,Furniture,Study Table,4,9000,20,28800.0,28000,800.0,Credit Card,Sneha
+1366,2025-07-16,Megha,Patna,East,Electronics,Mobile,1,22000,20,17600.0,17000,600.0,Cash,Ananya
+1367,2025-05-08,Samarth,Kolkata,East,Furniture,Study Table,3,9000,0,27000.0,21000,6000.0,Net Banking,Nisha
+1368,2025-09-23,Eshwar,Chandigarh,North,Clothing,Shirt,3,1200,5,3420.0,2100,1320.0,Net Banking,Priya
+1369,2025-09-11,Pooja,Chandigarh,North,Grocery,Tea Powder,1,650,5,617.5,480,137.5,UPI,Priya
+1370,2025-06-12,Sai,Ahmedabad,West,Electronics,Smart Watch,1,6000,10,5400.0,4300,1100.0,Cash,Nisha
+1371,2025-01-09,Akash,Pune,West,Clothing,Jeans,4,2200,0,8800.0,5600,3200.0,UPI,Amit
+1372,2025-09-17,Priya,Belagavi,South,Furniture,Office Chair,1,7000,15,5950.0,5200,750.0,Net Banking,Vikram
+1373,2025-11-12,Sai,Pune,West,Grocery,Rice Bag,5,1800,20,7200.0,7500,-300.0,Debit Card,Sneha
+1374,2025-10-02,Sneha,Belagavi,South,Electronics,Smart Watch,2,6000,5,11400.0,8600,2800.0,Cash,Nisha
+1375,2025-01-30,Karthik,Lucknow,North,Electronics,Smart TV,4,45000,5,171000.0,144000,27000.0,UPI,Vikram
+1376,2025-03-03,Arjun,Mysuru,South,Grocery,Rice Bag,3,1800,5,5130.0,4500,630.0,Credit Card,Amit
+1377,2025-05-13,Rohan,Mangaluru,South,Grocery,Tea Powder,5,650,20,2600.0,2400,1500.0,Debit Card,Rahul
+1378,2025-08-08,Ananya,Chandigarh,North,Clothing,Shirt,1,1200,10,1080.0,700,380.0,Net Banking,Sneha
+1379,2025-07-04,Aarav,Belagavi,South,Electronics,Headphones,4,2500,20,8000.0,6800,1200.0,Cash,Nisha
+1380,2025-10-21,Prajwal,Mangaluru,South,Clothing,Jeans,3,2200,0,6600.0,4200,2400.0,UPI,Priya
+1381,2025-01-24,Kavya,Chandigarh,North,Electronics,Laptop,1,55000,5,52250.0,42000,10250.0,Debit Card,Vikram
+1382,2025-12-02,Aisha,Patna,East,Furniture,Study Table,1,9000,20,7200.0,7000,200.0,Credit Card,Ananya
+1383,2025-10-20,Megha,Hubballi,South,Grocery,Tea Powder,3,650,0,1950.0,1440,510.0,UPI,Rohit
+1384,2025-01-24,Pooja,Lucknow,North,Electronics,Mobile,2,22000,20,35200.0,34000,1200.0,UPI,Megha
+1385,2025-10-11,Neha,Bhubaneswar,East,Clothing,Jacket,3,3500,0,10500.0,7200,3300.0,UPI,Ananya
+1386,2025-08-26,Megha,Hubballi,South,Clothing,Jacket,5,3500,5,16625.0,12000,4625.0,Net Banking,Megha
+1387,2025-07-29,Arjun,Kolkata,East,Furniture,Study Table,2,9000,0,18000.0,14000,4000.0,Credit Card,Rohit
+1388,2025-06-07,Aditya,Mumbai,West,Electronics,Smart TV,1,45000,15,38250.0,36000,2250.0,Credit Card,Rohit
+1389,2025-12-31,Ananya,Hubballi,South,Grocery,Sugar,1,700,5,665.0,560,105.0,UPI,Amit
+1390,2025-02-13,Akash,Patna,East,Furniture,Bookshelf,3,6500,15,16575.0,14400,2175.0,UPI,Rohit
+1391,2025-02-01,Aisha,Mangaluru,South,Grocery,Rice Bag,5,1800,20,7200.0,7500,-300.0,Credit Card,Priya
+1392,2025-06-12,Neha,Belagavi,South,Clothing,Jacket,4,3500,10,12600.0,9600,3000.0,Debit Card,Priya
+1393,2025-03-21,Aditya,Mysuru,South,Furniture,Study Table,5,9000,0,45000.0,35000,10000.0,Credit Card,Megha
+1394,2025-07-03,Rahul,Ahmedabad,West,Clothing,Shoes,1,4000,20,3200.0,2800,400.0,Cash,Kiran
+1395,2025-12-18,Priya,Ahmedabad,West,Clothing,Shirt,1,1200,5,1140.0,700,440.0,Net Banking,Amit
+1396,2025-07-02,Pooja,Hubballi,South,Clothing,Jeans,1,2200,5,2090.0,1400,690.0,Unknown,Amit
+1397,2025-07-27,Neha,Lucknow,North,Clothing,Jacket,2,3500,0,7000.0,4800,2200.0,Net Banking,Rohit
+1398,2025-03-04,Arjun,Hubballi,South,Electronics,Headphones,1,2500,5,2375.0,1700,675.0,UPI,Priya
+1399,2025-10-26,Akash,Mangaluru,South,Furniture,Bookshelf,3,6500,0,19500.0,14400,5100.0,Debit Card,Sneha
+1400,2025-02-17,Sneha,Bengaluru,South,Electronics,Mobile,4,22000,5,83600.0,68000,15600.0,UPI,Amit
+1401,2025-07-22,Kavya,Ahmedabad,West,Electronics,Mobile,5,22000,15,93500.0,85000,8500.0,UPI,Vikram
+1402,2025-04-06,Ananya,Lucknow,North,Grocery,Cooking Oil,3,1500,5,4275.0,3600,675.0,Debit Card,Megha
+1403,2025-11-12,Karthik,Patna,East,Furniture,Office Chair,5,7000,20,28000.0,26000,2000.0,Debit Card,Megha
+1404,2025-07-16,Sai,Pune,West,Grocery,Rice Bag,1,1800,10,1620.0,1500,120.0,Cash,Priya
+1405,2025-09-03,Samarth,Lucknow,North,Furniture,Office Chair,4,7000,10,25200.0,20800,4400.0,Cash,Ananya
+1406,2025-01-14,Sneha,Patna,East,Clothing,Shoes,3,4000,5,11400.0,8400,3000.0,Net Banking,Priya
+1407,2025-07-03,Akash,Bengaluru,South,Clothing,Shirt,4,1200,20,3840.0,2800,1040.0,Credit Card,Rahul
+1408,2025-01-29,Karthik,Mysuru,South,Furniture,Study Table,3,9000,20,21600.0,21000,600.0,Net Banking,Vikram
+1409,2025-06-12,Megha,Mumbai,West,Furniture,Study Table,2,9000,20,14400.0,14000,400.0,Net Banking,Amit
+1410,2025-09-10,Samarth,Chandigarh,North,Clothing,Jeans,5,2200,5,10450.0,7000,3450.0,Debit Card,Rahul
+1411,2025-11-05,Karthik,Ahmedabad,West,Electronics,Laptop,1,55000,5,52250.0,42000,10250.0,UPI,Rohit
+1412,2025-03-08,Sneha,Ahmedabad,West,Electronics,Smart TV,5,45000,5,213750.0,180000,33750.0,Credit Card,Ananya
+1413,2025-02-26,Harsha,Bengaluru,South,Electronics,Mobile,5,22000,5,104500.0,85000,19500.0,Debit Card,Sneha
+1414,2025-06-15,Sai,Mumbai,West,Grocery,Rice Bag,3,1800,10,4860.0,4500,360.0,Credit Card,Vikram
+1415,2025-12-22,Eshwar,Kolkata,East,Grocery,Tea Powder,2,650,20,1040.0,960,80.0,Debit Card,Priya
+1416,2025-03-07,Rohan,Lucknow,North,Furniture,Bookshelf,3,6500,10,17550.0,14400,3150.0,UPI,Nisha
+1417,2025-11-10,Karthik,Pune,West,Electronics,Mobile,5,22000,10,99000.0,85000,14000.0,Net Banking,Sneha
+1418,2025-05-02,Megha,Patna,East,Grocery,Cooking Oil,3,1500,0,4500.0,3600,900.0,Debit Card,Rahul
+1419,2025-05-16,Rahul,Lucknow,North,Electronics,Smart TV,4,45000,0,180000.0,144000,36000.0,Credit Card,Sneha
+1420,2025-07-17,Neha,Mumbai,West,Clothing,Shirt,1,1200,0,1200.0,700,500.0,Cash,Rahul
+1421,2025-10-07,Pooja,Patna,East,Grocery,Sugar,4,700,10,2520.0,2240,280.0,UPI,Megha
+1422,2025-01-18,Priya,Kolkata,East,Furniture,Study Table,4,9000,0,36000.0,28000,8000.0,UPI,Ananya
+1423,2025-07-12,Rohan,Belagavi,South,Electronics,Laptop,3,55000,5,156750.0,126000,30750.0,UPI,Rohit
+1424,2025-09-05,Arjun,Patna,East,Electronics,Smart TV,5,45000,20,180000.0,180000,0.0,Cash,Rahul
+1425,2025-06-19,Rahul,Delhi,North,Grocery,Cooking Oil,1,1500,0,1500.0,1200,300.0,Credit Card,Vikram
+1426,2025-02-19,Aarav,Chandigarh,North,Clothing,Jacket,3,3500,5,9975.0,7200,2775.0,Cash,Nisha
+1427,2025-01-02,Aisha,Jaipur,North,Grocery,Cooking Oil,1,1500,10,1350.0,1200,150.0,UPI,Kiran
+1428,2025-04-16,Rohan,Bhubaneswar,East,Grocery,Cooking Oil,1,1500,0,1500.0,1200,300.0,Debit Card,Sneha
+1429,2025-09-08,Prajwal,Ahmedabad,West,Electronics,Smart TV,4,45000,15,153000.0,144000,9000.0,Unknown,Sneha
+1430,2025-07-09,Rohan,Lucknow,North,Grocery,Cooking Oil,3,1500,15,3825.0,3600,225.0,Cash,Amit
+1431,2025-05-18,Akash,Belagavi,South,Grocery,Sugar,3,700,5,1995.0,1680,315.0,UPI,Rahul
+1432,2025-07-31,Akash,Kolkata,East,Electronics,Laptop,3,55000,20,132000.0,126000,6000.0,Credit Card,Rohit
+1433,2025-10-21,Karthik,Bengaluru,South,Grocery,Sugar,5,700,15,2975.0,2800,175.0,Cash,Kiran
+1434,2025-09-22,Akash,Mysuru,South,Grocery,Rice Bag,5,1800,20,7200.0,7500,-300.0,Net Banking,Rahul
+1435,2025-04-09,Sai,Mysuru,South,Grocery,Cooking Oil,2,1500,5,2850.0,2400,450.0,UPI,Vikram
+1436,2025-05-13,Sneha,Mysuru,South,Grocery,Cooking Oil,2,1500,20,2400.0,2400,0.0,UPI,Sneha
+1437,2025-08-23,Arjun,Pune,West,Grocery,Tea Powder,3,650,20,1560.0,1440,120.0,Net Banking,Nisha
+1438,2025-03-17,Akash,Jaipur,North,Grocery,Rice Bag,4,1800,5,6840.0,6000,840.0,Net Banking,Nisha
+1439,2025-05-27,Samarth,Kolkata,East,Electronics,Laptop,5,55000,0,275000.0,210000,65000.0,Debit Card,Vikram
+1440,2025-08-31,Aarav,Belagavi,South,Grocery,Sugar,5,700,20,2800.0,2800,0.0,Credit Card,Kiran
+1441,2025-06-19,Karthik,Pune,West,Furniture,Bookshelf,1,6500,15,5525.0,4800,725.0,UPI,Megha
+1442,2025-06-05,Priya,Patna,East,Clothing,Jacket,1,3500,10,3150.0,2400,750.0,Debit Card,Megha
+1443,2025-08-15,Sneha,Bhubaneswar,East,Electronics,Mobile,2,22000,10,39600.0,34000,5600.0,Debit Card,Vikram
+1444,2025-07-28,Kavya,Delhi,North,Electronics,Mobile,4,22000,5,83600.0,68000,15600.0,Net Banking,Ananya
+1445,2025-06-09,Harsha,Bhubaneswar,East,Electronics,Smart Watch,2,6000,0,12000.0,8600,3400.0,Cash,Rahul
+1446,2025-01-30,Karthik,Kolkata,East,Electronics,Mobile,2,22000,5,41800.0,34000,7800.0,UPI,Megha
+1447,2025-08-26,Harsha,Bengaluru,South,Clothing,Jeans,3,2200,10,5940.0,4200,1740.0,Cash,Sneha
+1448,2025-11-01,Neha,Lucknow,North,Electronics,Mobile,3,22000,15,56100.0,51000,5100.0,Credit Card,Megha
+1449,2025-12-19,Vivaan,Delhi,North,Clothing,Jacket,2,3500,10,6300.0,4800,1500.0,Debit Card,Amit
+1450,2025-04-24,Shraddha,Pune,West,Electronics,Mobile,5,22000,5,104500.0,85000,19500.0,Credit Card,Priya
+1451,2025-03-09,Shraddha,Belagavi,South,Grocery,Rice Bag,1,1800,15,1530.0,1500,30.0,Credit Card,Nisha
+1452,2025-06-06,Shraddha,Kolkata,East,Electronics,Mobile,3,22000,20,52800.0,51000,1800.0,Debit Card,Vikram
+1453,2025-04-22,Neha,Patna,East,Grocery,Tea Powder,4,650,10,2340.0,1920,420.0,Debit Card,Rohit
+1454,2025-12-06,Megha,Bhubaneswar,East,Grocery,Rice Bag,1,1800,20,1440.0,1500,-60.0,Net Banking,Nisha
+1455,2025-02-02,Sneha,Delhi,North,Clothing,Jacket,1,3500,15,2975.0,2400,575.0,Debit Card,Ananya
+1456,2025-03-18,Harsha,Bhubaneswar,East,Clothing,Jacket,3,3500,5,9975.0,7200,2775.0,Credit Card,Amit
+1457,2025-12-02,Kavya,Kolkata,East,Grocery,Tea Powder,2,650,0,1300.0,960,340.0,Unknown,Kiran
+1458,2025-10-26,Akash,Patna,East,Grocery,Sugar,4,700,0,2800.0,2240,560.0,Credit Card,Ananya
+1459,2025-06-03,Rohan,Chandigarh,North,Furniture,Bookshelf,3,6500,20,15600.0,14400,1200.0,Net Banking,Rahul
+1460,2025-10-14,Rohan,Belagavi,South,Electronics,Headphones,2,2500,10,4500.0,3400,1100.0,Debit Card,Sneha
+1461,2025-06-19,Megha,Hubballi,South,Clothing,Jeans,3,2200,15,5610.0,4200,1410.0,Debit Card,Nisha
+1462,2025-11-21,Akash,Belagavi,South,Grocery,Rice Bag,4,1800,0,7200.0,6000,1200.0,Net Banking,Nisha
+1463,2025-12-15,Pooja,Mysuru,South,Grocery,Cooking Oil,5,1500,0,7500.0,6000,1500.0,Net Banking,Kiran
+1464,2025-06-25,Aisha,Pune,West,Electronics,Mobile,2,22000,5,41800.0,34000,7800.0,Net Banking,Megha
+1465,2025-06-20,Shraddha,Mangaluru,South,Clothing,Jeans,1,2200,15,1870.0,1400,470.0,Credit Card,Ananya
+1466,2025-04-18,Rohan,Lucknow,North,Electronics,Laptop,4,55000,10,198000.0,168000,30000.0,Net Banking,Rahul
+1467,2025-11-21,Aisha,Ahmedabad,West,Electronics,Mobile,5,22000,15,93500.0,85000,8500.0,Cash,Vikram
+1468,2025-04-13,Megha,Ahmedabad,West,Grocery,Rice Bag,1,1800,20,1440.0,1500,-60.0,UPI,Ananya
+1469,2025-04-26,Megha,Kolkata,East,Furniture,Office Chair,1,7000,5,6650.0,5200,1450.0,Debit Card,Rahul
+1470,2025-01-24,Priya,Mysuru,South,Grocery,Tea Powder,2,650,0,1300.0,960,340.0,Debit Card,Megha
+1471,2025-09-08,Megha,Chandigarh,North,Clothing,Shoes,2,4000,10,7200.0,5600,1600.0,Credit Card,Rahul
+1472,2025-03-09,Rahul,Patna,East,Grocery,Rice Bag,2,1800,5,3420.0,3000,420.0,UPI,Nisha
+1473,2025-07-12,Shraddha,Jaipur,North,Furniture,Office Chair,3,7000,0,21000.0,15600,5400.0,Debit Card,Rohit
+1474,2025-12-01,Arjun,Delhi,North,Electronics,Smart Watch,1,6000,0,6000.0,4300,1700.0,UPI,Sneha
+1475,2025-05-10,Kavya,Pune,West,Grocery,Sugar,1,700,20,560.0,560,0.0,Unknown,Priya
+1476,2025-12-06,Harsha,Chandigarh,North,Electronics,Smart TV,4,45000,0,180000.0,144000,36000.0,Debit Card,Nisha
+1477,2025-11-13,Aditya,Delhi,North,Furniture,Bookshelf,1,6500,20,5200.0,4800,400.0,Debit Card,Sneha
+1478,2025-04-13,Ananya,Kolkata,East,Electronics,Headphones,2,2500,20,4000.0,3400,600.0,Net Banking,Priya
+1479,2025-10-08,Kavya,Mumbai,West,Grocery,Tea Powder,2,650,0,1300.0,960,340.0,Credit Card,Megha
+1480,2025-02-26,Akash,Mumbai,West,Furniture,Office Chair,1,7000,0,7000.0,5200,1800.0,Cash,Rahul
+1481,2025-08-22,Priya,Mysuru,South,Electronics,Laptop,3,55000,5,156750.0,126000,30750.0,Debit Card,Megha
+1482,2025-07-04,Prajwal,Bengaluru,South,Electronics,Mobile,1,22000,10,19800.0,17000,2800.0,Debit Card,Vikram
+1483,2025-03-12,Prajwal,Chandigarh,North,Electronics,Laptop,1,55000,0,55000.0,42000,13000.0,Credit Card,Ananya
+1484,2025-06-25,Rohan,Mumbai,West,Grocery,Tea Powder,1,650,10,585.0,480,105.0,UPI,Vikram
+1485,2025-08-04,Shraddha,Pune,West,Grocery,Tea Powder,4,650,15,2210.0,1920,290.0,Credit Card,Sneha
+1486,2025-10-30,Kavya,Mangaluru,South,Electronics,Mobile,1,22000,15,18700.0,17000,1700.0,Net Banking,Megha
+1487,2025-12-17,Sai,Mangaluru,South,Grocery,Tea Powder,5,650,0,3250.0,2400,850.0,Cash,Megha
+1488,2025-05-14,Shraddha,Mysuru,South,Grocery,Sugar,1,700,0,700.0,560,140.0,Debit Card,Amit
+1489,2025-12-19,Eshwar,Chandigarh,North,Furniture,Sofa,5,32000,20,128000.0,130000,-2000.0,UPI,Vikram
+1490,2025-03-18,Samarth,Lucknow,North,Furniture,Bookshelf,3,6500,15,16575.0,14400,1500.0,Net Banking,Amit
+1491,2025-02-08,Kavya,Bengaluru,South,Furniture,Bookshelf,4,6500,5,24700.0,19200,5500.0,Debit Card,Priya
+1492,2025-10-09,Shraddha,Mumbai,West,Clothing,Shirt,5,1200,5,5700.0,3500,2200.0,Cash,Vikram
+1493,2025-10-21,Neha,Bhubaneswar,East,Furniture,Office Chair,4,7000,15,23800.0,20800,3000.0,UPI,Megha
+1494,2025-02-22,Pooja,Ahmedabad,West,Clothing,Shirt,4,1200,0,4800.0,2800,1500.0,Cash,Amit
+1495,2025-11-23,Priya,Jaipur,North,Electronics,Laptop,5,55000,20,220000.0,210000,10000.0,Net Banking,Rohit
+1496,2025-04-25,Neha,Hubballi,South,Grocery,Tea Powder,3,650,0,1950.0,1440,510.0,Debit Card,Rohit
+1497,2025-02-19,Prajwal,Kolkata,East,Grocery,Tea Powder,4,650,0,2600.0,1920,680.0,Credit Card,Amit
+1498,2025-07-11,Aditya,Mumbai,West,Clothing,Jacket,5,3500,20,14000.0,12000,2000.0,UPI,Rahul
+1499,2025-11-09,Rahul,Ahmedabad,West,Furniture,Bookshelf,1,6500,10,5850.0,4800,1050.0,Credit Card,Sneha
+1500,2025-06-23,Aditya,Patna,East,Grocery,Cooking Oil,4,1500,5,5700.0,4800,900.0,Cash,Amit
